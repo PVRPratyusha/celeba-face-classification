@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+celebA/
+*.jpg
+*.png
+*.pth
+.DS_Store
